@@ -4,20 +4,49 @@
 @tailwind utilities;
 
 @layer base {
-  html {
-    scroll-behavior: smooth;
-  }
   body {
-    @apply bg-white text-gray-900;
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: #030014;
+    overflow-x: hidden;
   }
 }
 
-@layer components {
-  .apple-card {
-    @apply rounded-3xl bg-white transition-all duration-300;
-    box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.05), 0 1px 2px rgba(0, 0, 0, 0.02);
+@layer utilities {
+  .delay-700 {
+    animation-delay: 700ms;
   }
-  .apple-card:hover {
-    box-shadow: 0 30px 45px -12px rgba(0, 0, 0, 0.12), 0 0 0 1px rgba(0, 0, 0, 0.01);
+  .delay-1000 {
+    animation-delay: 1000ms;
   }
+  .line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom range input for volume */
+input[type="range"] {
+  -webkit-appearance: none;
+  background: rgba(255,255,255,0.2);
+  border-radius: 5px;
+}
+input[type="range"]:focus {
+  outline: none;
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #22d3ee;
+  cursor: pointer;
+  box-shadow: 0 0 4px cyan;
 }
