@@ -1,20 +1,71 @@
-/* src/index.css */
+/* index.css */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  
   body {
-    @apply bg-gray-50 dark:bg-gray-900 transition-colors duration-300;
+    @apply m-0 p-0 overflow-x-hidden;
+  }
+
+  [data-theme="cyan-white"] {
+    --glass-bg: rgba(255, 255, 255, 0.08);
+    --glass-border: rgba(255, 255, 255, 0.25);
+    --accent: #06b6d4;
+  }
+  
+  [data-theme="purple-pink"] {
+    --glass-bg: rgba(255, 255, 255, 0.07);
+    --glass-border: rgba(255, 255, 255, 0.2);
+    --accent: #ec4899;
+  }
+  
+  [data-theme="blue-black"] {
+    --glass-bg: rgba(0, 0, 0, 0.4);
+    --glass-border: rgba(59, 130, 246, 0.4);
+    --accent: #3b82f6;
   }
 }
 
 @layer components {
-  .bento-card {
-    @apply bg-white dark:bg-gray-800 rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden;
+  .glass-card {
+    @apply backdrop-blur-xl rounded-2xl border border-white/20 shadow-2xl;
+    background: var(--glass-bg);
+    border-color: var(--glass-border);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   }
   
-  .bento-card-hover {
-    @apply hover:scale-[1.02] hover:shadow-2xl;
+  .glass-card:hover {
+    @apply transform -translate-y-2 shadow-xl;
+    background: rgba(255, 255, 255, 0.12);
+    border-color: rgba(255, 255, 255, 0.4);
+  }
+
+  .glass-nav {
+    @apply backdrop-blur-2xl border-b border-white/20;
+    background: rgba(10, 10, 20, 0.3);
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+  
+  @keyframes float {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(5deg); }
+  }
+  
+  .animate-pulse-slow {
+    animation: pulseSlow 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+  
+  @keyframes pulseSlow {
+    0%, 100% { opacity: 0.5; transform: scale(1); }
+    50% { opacity: 0.8; transform: scale(1.05); }
   }
 }
