@@ -1,219 +1,238 @@
-# 🚀 Space Exploration UI
 
-An immersive, interactive space exploration dashboard with dynamic galaxy backgrounds, floating planets, parallax stars, orbit animations, and atmospheric space sound effects. Built with React, TailwindCSS, Vite, and localStorage for persistent user preferences.
+markdown
+# 🔐 Hacker Terminal Portfolio
 
-![Space Exploration UI Demo](https://via.placeholder.com/800x400?text=Space+Exploration+UI)
+![Version](https://img.shields.io/badge/version-2.0-green)
+![React](https://img.shields.io/badge/React-18.2-blue)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.4-green)
+![Vite](https://img.shields.io/badge/Vite-5.0-purple)
+
+## 🖥️ Live Demo
+
+A cyberpunk-style terminal portfolio with Linux-like interface, typing animations, and command-based navigation.
 
 ## ✨ Features
 
-- **🌌 Dynamic Galaxy Background** - Deep space gradient with animated nebula effects
-- **🪐 Floating Planets** - Interactive planet cards with orbit animations
-- **⭐ Parallax Stars** - Mouse-responsive star field with twinkling effects
-- **🌀 Orbit Animations** - Planets rotate around central points with varying orbit speeds
-- **🔊 Space Sound Effects** - Ambient space music with volume control (using Howler.js)
-- **💾 LocalStorage Persistence** - Saves sound preferences (enabled/disabled, volume)
-- **📱 Fully Responsive** - Works seamlessly on desktop, tablet, and mobile devices
-- **✨ Smooth Animations** - Hover effects, transitions, and pulsing glows
+- **Linux Terminal UI** - Authentic command-line interface experience
+- **Typing Animations** - Smooth cursor blinking and typing effects
+- **Command-Based Navigation** - Navigate through portfolio using shell commands
+- **Fake Shell Commands** - Realistic terminal commands (ls, cd, pwd, whoami, etc.)
+- **Green Monochrome Mode** - Classic hacker aesthetic with green-on-black theme
+- **Fully Responsive** - Works seamlessly on desktop, tablet, and mobile
+- **LocalStorage Persistence** - Saves command history between sessions
+- **15+ Commands** - Interactive commands to explore portfolio content
+
+## 🎮 Available Commands
+
+| Command | Description |
+|---------|-------------|
+| `help` | Display all available commands |
+| `about` | Show hacker biography & mission |
+| `skills` | List technical skills & tools |
+| `projects` | Display featured projects |
+| `contact` | Show contact information |
+| `clear` | Clear terminal history |
+| `whoami` | Display identity information |
+| `sudo whoami` | Easter egg - gain root privileges |
+| `neofetch` | System information with ASCII art |
+| `ls` | List directory contents |
+| `cd [dir]` | Change directory (projects/ or ..) |
+| `pwd` | Print working directory |
+| `echo [text]` | Print any message |
+| `date` | Show current server time |
+| `matrix` | Simulate matrix mode |
 
 ## 🛠️ Tech Stack
 
-- **React 18** - UI framework
-- **Vite** - Build tool and dev server
-- **TailwindCSS** - Utility-first CSS framework
-- **Howler.js** - Audio management library
-- **LocalStorage API** - Client-side storage for preferences
+- **Frontend Framework**: React 18
+- **Build Tool**: Vite
+- **Styling**: TailwindCSS
+- **Icons**: Emoji-based (no external dependencies)
+- **Fonts**: Google Fonts - Fira Code
+- **State Management**: React Hooks (useState, useEffect)
+- **Persistence**: LocalStorage API
 
 ## 📁 Project Structure
-
-
-space-exploration-ui/
+hacker-terminal/
 ├── src/
 │ ├── components/
-│ │ ├── GalaxyBackground.jsx # Animated galaxy/nebula background
-│ │ ├── StarParallax.jsx # Parallax star field with mouse tracking
-│ │ ├── PlanetCard.jsx # Individual planet display card
-│ │ ├── OrbitAnimation.jsx # Orbit rotation animation logic
-│ │ └── SoundControls.jsx # Audio toggle and volume slider
+│ │ ├── TerminalHeader.jsx # Terminal window header with controls
+│ │ ├── CommandLine.jsx # Interactive command input line
+│ │ ├── HistoryEntry.jsx # Command and response display
+│ │ └── AsciiArt.jsx # Welcome ASCII art banner
 │ ├── data/
-│ │ └── planetsData.js # Planet information dataset
-│ ├── hooks/
-│ │ └── useLocalStorage.js # Custom localStorage hook
-│ ├── App.jsx # Main application component
+│ │ └── terminalData.js # Portfolio content and commands data
+│ ├── App.jsx # Main application logic
 │ ├── main.jsx # Application entry point
-│ └── index.css # Global styles and Tailwind imports
+│ └── index.css # Global styles and animations
+├── public/
+│ └── vite.svg # Favicon
 ├── index.html # HTML template
 ├── package.json # Dependencies and scripts
-├── vite.config.js # Vite configuration
 ├── tailwind.config.js # TailwindCSS configuration
 ├── postcss.config.js # PostCSS configuration
 └── README.md # Project documentation
 
 text
 
-## 🚀 Getting Started
+## 🚀 Installation & Setup
 
 ### Prerequisites
 
-- **Node.js** (v16 or higher)
-- **npm** or **yarn** or **pnpm**
+- Node.js (v16 or higher)
+- npm or yarn package manager
 
-### Installation
+### Step 1: Create Vite Project
 
-1. **Clone the repository**
 ```bash
-git clone https://github.com/yourusername/space-exploration-ui.git
-cd space-exploration-ui
-Install dependencies
-
+npm create vite@latest hacker-terminal -- --template react
+cd hacker-terminal
+Step 2: Install Dependencies
 bash
 npm install
-# or
-yarn install
-# or
-pnpm install
-Start the development server
+npm install -D tailwindcss postcss autoprefixer
+npx tailwindcss init -p
+Step 3: Install Additional Fonts
+Add Fira Code font by including in index.html:
 
+html
+<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&display=swap" rel="stylesheet">
+Step 4: Configure TailwindCSS
+Replace tailwind.config.js with the configuration provided in the project files.
+
+Step 5: Add Project Files
+Copy all the source files from the project into their respective directories.
+
+Step 6: Run Development Server
 bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-Open your browser
-Navigate to http://localhost:5173 to see the application running
-
-Build for Production
+Step 7: Build for Production
 bash
 npm run build
-# or
-yarn build
-# or
-pnpm build
-The built files will be in the dist/ directory.
-
-Preview Production Build
-bash
 npm run preview
-# or
-yarn preview
-# or
-pnpm preview
-🎮 How to Use
-Explore Planets - Click on any planet card to select and view detailed information
+🎯 How to Use
+Start the terminal - The portfolio loads with a welcome message
 
-Toggle Sound - Use the 🔊/🔇 button in the top-right to enable/disable ambient space music
+Type commands - Enter any command from the list above
 
-Adjust Volume - When sound is enabled, use the volume slider to control audio level
+Press Enter - Execute the command and see the response
 
-Watch Orbit Animations - Each planet orbits at its own unique speed (5-12 seconds)
+Navigate - Use ls and cd projects to explore
 
-Mouse Parallax - Move your mouse to see the star field shift subtly
+Clear screen - Use clear to reset the terminal
 
-Responsive Design - Resize your browser window to see the layout adapt
-
-🎨 Planet Data
-The application includes 6 unique planets:
-
-Planet Name	Type	Orbit Duration	Size	Distance
-Aetheris	Crimson desert world	6s	Medium	0.8 AU
-Nebulon	Gas giant with rings	10s	Large	2.3 AU
-Terra Nova	Earth-like habitable	8s	Medium	1.2 AU
-Pyroclast	Volcanic inferno	5s	Small	0.4 AU
-Frostveil	Cryo-ice caverns	12s	Large	4.6 AU
-Onyx Ring	Dark matter anomaly	9s	Medium	3.1 AU
-🔊 Audio Credits
-Ambient Space Music: Mixkit Deep Space Ambient
-
-Click Sound Effect: Mixkit Tech Click
+Session persistence - Your command history saves automatically
 
 🎨 Customization
-Adding New Planets
-Edit src/data/planetsData.js and add a new object to the planetsData array:
+Changing Portfolio Content
+Edit src/data/terminalData.js to update:
+
+About section - Modify aboutText object
+
+Skills - Update skillsList array
+
+Projects - Edit projectsList array with your projects
+
+Contact info - Change contactInfo array
+
+Commands - Add or remove commands in commands array
+
+Styling Modifications
+Colors - Modify Tailwind color classes in components
+
+Animations - Adjust animation durations in tailwind.config.js
+
+Fonts - Change font family in index.css
+
+Adding New Commands
+In App.jsx, add a new case to the switch statement:
 
 javascript
-{
-  id: 7,
-  name: 'Your Planet Name',
-  shortDesc: 'Brief description',
-  description: 'Detailed description for the info panel',
-  imageColor: '#hexcolor',
-  orbitDuration: 7, // seconds per orbit
-  size: 'Small', // 'Small', 'Medium', or 'Large'
-  distance: 'X.X AU',
-}
-Modifying Sound Files
-Replace the audio URLs in App.jsx (lines 18 and 58) with your own hosted audio files.
+case 'yourcommand':
+  addHistoryEntry({ 
+    type: 'response', 
+    content: 'Your response here' 
+  });
+  break;
+📱 Responsive Design
+The terminal is fully responsive with:
 
-Changing Animation Speeds
-Adjust the orbitDuration values in planetsData.js. The orbit animation will automatically adapt.
+Desktop: Full terminal experience with all features
 
-Customizing Colors
-Modify the gradient colors in GalaxyBackground.jsx or update the Tailwind theme in tailwind.config.js.
+Tablet: Adjusted padding and font sizes
 
-📱 Responsive Breakpoints
-Mobile: < 640px (single column layout)
+Mobile: Compact layout with scrollable terminal area
 
-Tablet: 640px - 1024px (2 columns)
+🔒 LocalStorage Features
+Command History: Saves all commands and responses
 
-Desktop: 1024px - 1280px (3 columns)
+Session Persistence: Terminal state persists after page refresh
 
-Large Desktop: > 1280px (4 columns)
+Clear Functionality: clear command resets localStorage
 
-🐛 Known Issues
-Audio Autoplay Policy: Browsers may require user interaction before playing audio. The app includes a workaround that starts audio on first click/tap.
+🐛 Troubleshooting
+Common Issues
+Backtick errors in neofetch - Use the simplified ASCII art version provided
 
-Performance: On very low-end devices, consider reducing the number of stars in StarParallax.jsx (line 13).
+TailwindCSS not working - Ensure PostCSS configuration is correct
 
-🤝 Contributing
-Contributions are welcome! Please follow these steps:
+Commands not responding - Check case sensitivity (all commands lowercase)
 
-Fork the repository
+LocalStorage not saving - Check browser privacy settings
 
-Create a feature branch (git checkout -b feature/AmazingFeature)
+Development Tips
+Use npm run dev for hot reloading
 
-Commit your changes (git commit -m 'Add some AmazingFeature')
+Check browser console for errors
 
-Push to the branch (git push origin feature/AmazingFeature)
+Clear localStorage manually if needed: localStorage.clear()
 
-Open a Pull Request
+🌟 Future Enhancements
+Tab completion for commands
+
+Command history (up/down arrow keys)
+
+More ASCII art variations
+
+Custom themes (amber, blue, purple)
+
+Sound effects for typing
+
+Multi-user session support
+
+Export command history feature
 
 📄 License
-This project is licensed under the MIT License - see the LICENSE file for details.
+MIT License - Feel free to use and modify for your own portfolio!
 
-🙏 Acknowledgments
-TailwindCSS for the utility-first CSS framework
-
-Howler.js for seamless audio management
-
-Vite for the blazing fast build tool
-
-Mixkit for free audio assets
-
-NASA's visualizations for space color inspiration
+🤝 Contributing
+Contributions, issues, and feature requests are welcome!
 
 📧 Contact
-Your Name - @yourtwitter - email@example.com
+For questions or suggestions, reach out via:
 
-Project Link: https://github.com/yourusername/space-exploration-ui
+GitHub Issues
 
-🌟 Show Your Support
-If you found this project helpful or interesting, please give it a ⭐ on GitHub!
+Email: your-email@example.com
 
-Built with 🚀 and ☕ during a cosmic coding session
+🙏 Acknowledgments
+Inspired by classic hacker movies and terminal interfaces
+
+Built with React and TailwindCSS
+
+ASCII art from various open-source collections
+
+Made with 💚 by Terminal Hacker | Green Monochrome Forever
 
 text
 
-This README includes:
-- Project overview and features
-- Complete tech stack information
-- Folder structure documentation
-- Installation and setup instructions
-- Usage guide
-- Customization options
-- Responsive design details
-- Known issues and solutions
-- Contributing guidelines
-- License information
-- Acknowledgments
+This README provides:
+1. **Project overview** - What the project does and its features
+2. **Technical details** - Stack, structure, and commands
+3. **Installation guide** - Step-by-step setup instructions
+4. **Usage instructions** - How to interact with the terminal
+5. **Customization guide** - How to modify content and styling
+6. **Troubleshooting** - Common issues and solutions
+7. **Future enhancements** - Planned features
 
-You can save this as `README.md` in your project root directory. Don't forget to replace placeholder links (like the demo image URL and your contact info) with actual values when you deploy the project!
+Save this as `README.md` in your project root directory.
