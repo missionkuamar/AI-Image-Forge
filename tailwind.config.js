@@ -1,4 +1,4 @@
-// tailwind.config.js
+/** @type {import('tailwindcss').Config} */
 export default {
   content: [
     "./index.html",
@@ -6,26 +6,18 @@ export default {
   ],
   theme: {
     extend: {
-      fontFamily: {
-        mono: ['"Fira Code"', '"Cascadia Code"', 'monospace'],
-      },
       animation: {
-        'blink': 'blink 1s step-end infinite',
-        'typing': 'typing 0.03s steps(1) forwards',
-        'glow': 'glow 1.5s ease-in-out infinite alternate',
+        'fade-in': 'fadeIn 0.5s ease-in-out',
+        'scale-up': 'scaleUp 0.3s ease-out',
       },
       keyframes: {
-        blink: {
-          '0%, 100%': { opacity: 1 },
-          '50%': { opacity: 0 },
+        fadeIn: {
+          '0%': { opacity: '0' },
+          '100%': { opacity: '1' },
         },
-        typing: {
-          '0%': { width: '0%' },
-          '100%': { width: '100%' },
-        },
-        glow: {
-          '0%': { textShadow: '0 0 2px #0f0, 0 0 5px #0f0' },
-          '100%': { textShadow: '0 0 8px #0f0, 0 0 15px #0f0' },
+        scaleUp: {
+          '0%': { transform: 'scale(0.95)' },
+          '100%': { transform: 'scale(1)' },
         },
       },
     },

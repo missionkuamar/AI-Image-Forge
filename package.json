@@ -20,6 +20,7 @@
     "html2canvas": "^1.4.1",
     "jspdf": "^2.5.2",
     "jspdf-autotable": "^3.8.4",
+    "lucide-react": "^1.17.0",
     "otplib": "^13.4.1",
     "passport": "^0.7.0",
     "passport-google-oauth20": "^2.0.0",

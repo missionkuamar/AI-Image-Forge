@@ -1,46 +1,41 @@
-/* src/index.css */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
   body {
-    @apply bg-black min-h-screen;
-    background: radial-gradient(circle at 30% 10%, #0a2a0a, #020502);
+    background-color: #0a0a0a;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    overflow-x: hidden;
   }
-  
-  /* Custom scrollbar - green monochrome */
-  ::-webkit-scrollbar {
-    width: 8px;
-    height: 8px;
-  }
-  ::-webkit-scrollbar-track {
-    background: #0a2a0a;
-    border-radius: 4px;
-  }
-  ::-webkit-scrollbar-thumb {
-    background: #2aff2a;
-    border-radius: 4px;
-  }
-  ::-webkit-scrollbar-thumb:hover {
-    background: #5eff5e;
-  }
-}
 
-@layer components {
-  .terminal-glow {
-    box-shadow: 0 0 15px rgba(50, 255, 50, 0.15), inset 0 0 8px rgba(50, 255, 50, 0.05);
+  /* Custom scrollbar for horizontal scroll rows */
+  .horizontal-scroll::-webkit-scrollbar {
+    height: 6px;
   }
   
-  .prompt-text {
-    @apply text-[#2aff2a] font-mono font-semibold;
+  .horizontal-scroll::-webkit-scrollbar-track {
+    background: #1a1a1a;
+    border-radius: 10px;
   }
   
-  .command-input {
-    @apply bg-transparent border-none outline-none text-[#2aff2a] font-mono w-full caret-[#2aff2a];
+  .horizontal-scroll::-webkit-scrollbar-thumb {
+    background: #e50914;
+    border-radius: 10px;
   }
   
-  .response-text {
-    @apply text-[#b3ffb3] font-mono text-sm md:text-base leading-relaxed;
+  .horizontal-scroll::-webkit-scrollbar-thumb:hover {
+    background: #f6121d;
+  }
+
+  /* Smooth hover transitions */
+  .card-hover {
+    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
   }
 }
