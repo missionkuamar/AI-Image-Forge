@@ -1,91 +1,137 @@
-# 🤖 AI Automation Agency UI - NeuralFlow
+# 🌌 Cyberpunk Developer Portfolio
 
-![React](https://img.shields.io/badge/React-18.2.0-61dafb?logo=react)
-![Vite](https://img.shields.io/badge/Vite-5.0.8-646cff?logo=vite)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.4.0-38bdf8?logo=tailwindcss)
-![License](https://img.shields.io/badge/License-MIT-green)
+<div align="center">
 
-A cutting-edge, production-ready AI Automation Agency dashboard built with React, Tailwind CSS, and Vite. Features real-time analytics, animated visualizations, and persistent data storage.
+![Neon Preview](https://img.shields.io/badge/UI-Cyberpunk-ff00ff?style=for-the-badge&logo=neon)
+![Built with React](https://img.shields.io/badge/Built%20with-React-00ffff?style=for-the-badge&logo=react)
+![TailwindCSS](https://img.shields.io/badge/Styled%20with-Tailwind-00ffff?style=for-the-badge&logo=tailwindcss)
+![Vite](https://img.shields.io/badge/Powered%20by-Vite-ff00ff?style=for-the-badge&logo=vite)
 
-![NeuralFlow Dashboard Preview](https://via.placeholder.com/1200x600?text=NeuralFlow+AI+Dashboard)
+**A futuristic, neon-soaked portfolio with terminal authentication, holographic cards, and interactive cyberpunk aesthetics.**
+
+[Live Demo](#) • [Report Bug](#) • [Request Feature](#)
+
+</div>
+
+---
+
+## 📸 Preview
+┌─────────────────────────────────────────────────────────────┐
+│ ┌─────────────────────────────────────────────────────┐ │
+│ │ > INITIALIZING CYBERPUNK SYSTEM... │ │
+│ │ > LOADING NEURAL INTERFACE... │ │
+│ │ > ESTABLISHING SECURE CONNECTION... │ │
+│ │ > ACCESS GRANTED. │ │
+│ │ │ │
+│ │ WELCOME TO THE GRID, USER. │ │
+│ │ Please enter your access code to continue... │ │
+│ │ > █ │ │
+│ └─────────────────────────────────────────────────────┘ │
+│ │
+│ 🌟 NEON KNIGHT │
+│ // FULL-STACK CYBERPUNK DEVELOPER │
+│ │
+│ [EXPLORE THE GRID] [DOWNLOAD RESUME] │
+└─────────────────────────────────────────────────────────────┘
+
+text
 
 ## ✨ Features
 
-### Core Components
-- **🎨 AI Dashboard Design** - Modern gradient hero section with animated background
-- **💎 Floating Analytics Cards** - Hover-enabled cards with float animations showing key metrics
-- **⚙️ Automation Workflow Timeline** - Visual workflow progress with status indicators
-- **📊 Live Stats Counter** - Real-time updating statistics with localStorage persistence
-- **🔗 Animated Nodes & Connections** - SVG-based neural network visualization with pulsing nodes
+### 🔐 Terminal Authentication System
+- **Boot sequence animation** with typed initialization messages
+- **Access code protection** - enter `cyberpunk2024` to unlock
+- **localStorage persistence** - authenticate once per browser
+- **Retro terminal UI** with blinking cursor and command-line input
 
-### Complete Sections
-- **🚀 Services** - Core automation service offerings
-- **🧠 AI Tools** - Integrated AI technologies showcase
-- **📈 Client Automation** - Performance metrics dashboard
-- **💰 Pricing** - Tiered pricing plans with feature comparison
-- **⭐ Testimonials** - Client success stories
-- **📱 Fully Responsive** - Mobile-first design using Tailwind CSS
+### 🌈 Visual Effects
+- **Animated grid background** with drifting neon particles
+- **Mouse-follow light effect** - cast a glow wherever your cursor moves
+- **Hologram-style cards** with blur backdrop and neon borders
+- **Scanline overlay** for authentic CRT monitor feel
+- **Floating animations** on hero section elements
+- **Glow text effects** with pulsing neon shadows
 
-### Technical Features
-- LocalStorage integration for data persistence
-- Real-time counter updates (every 4 seconds)
-- Smooth animations using Tailwind keyframes
-- Glass morphism effects and modern gradients
-- Cross-session state preservation
+### 🎮 Interactive UI
+- **Sticky navigation bar** with active section highlighting
+- **Theme switching** between purple and blue neon color schemes
+- **Smooth scroll navigation** between portfolio sections
+- **Hover effects** on all interactive elements
+- **Project cards** with tech stack tags and expandable details
+
+### 📱 Fully Responsive
+- Mobile-first design with Tailwind breakpoints
+- Grid layout adapts (4 → 2 → 1 columns)
+- Terminal text scales appropriately on all devices
+- Touch-friendly navigation
+
+### 💾 Data Persistence
+- Terminal completion status saved to localStorage
+- Theme preference remembered across sessions
+- No backend required - works entirely client-side
 
 ## 🛠️ Tech Stack
 
-- **Frontend Framework:** React 18.2.0
-- **Build Tool:** Vite 5.0.8
-- **Styling:** Tailwind CSS 3.4.0
-- **Icons:** Font Awesome 6 (CDN)
-- **Fonts:** Google Fonts (Inter)
-- **State Management:** React Hooks + localStorage
+| Category | Technologies |
+|----------|--------------|
+| **Frontend** | React 18, Vite |
+| **Styling** | Tailwind CSS, CSS Animations |
+| **State** | React Hooks (useState, useEffect, useRef) |
+| **Storage** | localStorage API |
+| **Icons** | Emoji / Unicode (no external deps) |
+| **Build Tool** | Vite |
 
 ## 📁 Project Structure
-ai-automation-agency/
+cyberpunk-portfolio/
+├── public/
+│ └── favicon.svg
+├── src/
+│ ├── components/
+│ │ ├── AnimatedBackground.jsx # Grid + particle system
+│ │ ├── MouseLight.jsx # Mouse-follow neon effect
+│ │ ├── Navbar.jsx # Sticky navigation + theme toggle
+│ │ ├── Terminal.jsx # Boot sequence + authentication
+│ │ ├── Hero.jsx # Main landing section
+│ │ ├── Projects.jsx # Projects grid container
+│ │ ├── ProjectCard.jsx # Hologram-style project cards
+│ │ ├── Skills.jsx # Animated skill bars + tags
+│ │ └── Contact.jsx # Contact form + social links
+│ ├── App.jsx # Main app + routing logic
+│ ├── main.jsx # Entry point
+│ └── index.css # Global styles + animations
 ├── index.html
 ├── package.json
-├── vite.config.js
 ├── tailwind.config.js
 ├── postcss.config.js
-├── src/
-│ ├── main.jsx # Entry point
-│ ├── App.jsx # Main app component
-│ ├── index.css # Global styles + Tailwind
-│ └── components/
-│ ├── Dashboard.jsx # Hero section
-│ ├── FloatingCards.jsx # Analytics cards
-│ ├── WorkflowTimeline.jsx
-│ ├── LiveStats.jsx # Real-time counter
-│ ├── AnimatedNodes.jsx # SVG visualization
-│ ├── Services.jsx
-│ ├── AITools.jsx
-│ ├── ClientAutomation.jsx
-│ ├── Pricing.jsx
-│ ├── Testimonials.jsx
-│ └── Footer.jsx
-└── public/
+└── README.md
 
 text
 
 ## 🚀 Getting Started
 
 ### Prerequisites
+
 - Node.js (v16 or higher)
-- npm or yarn package manager
+- npm or yarn or pnpm
 
 ### Installation
 
-1. **Clone the repository**
+1. **Create a new Vite project**
 ```bash
-git clone https://github.com/yourusername/ai-automation-agency.git
-cd ai-automation-agency
-Install dependencies
+npm create vite@latest cyberpunk-portfolio -- --template react
+cd cyberpunk-portfolio
+Install Tailwind CSS
+
+bash
+npm install tailwindcss postcss autoprefixer
+npx tailwindcss init -p
+Copy the source files from this repository into your project
+
+Install dependencies (if any additional packages needed)
 
 bash
 npm install
-Start development server
+Start the development server
 
 bash
 npm run dev
@@ -93,99 +139,88 @@ Build for production
 
 bash
 npm run build
-Preview production build
+Access Code
+The terminal requires an access code to proceed:
 
-bash
-npm run preview
-The app will be available at http://localhost:5173
-
-🎯 Key Features Explained
-Live Stats Counter
-Automatically increments every 4 seconds
-
-Data persists across page reloads using localStorage
-
-Tracks three metrics: Total Automations, Active Clients, AI Efficiency
-
-Real-time updates without page refresh
-
-Floating Analytics Cards
-Four key metrics displayed in animated cards
-
-Individual float animations with staggered delays
-
-Glass morphism effect with gradient backgrounds
-
-Hover effects with scale transformation
-
-Animated Nodes Visualization
-SVG-based neural network representation
-
-Pulsing nodes with different animation delays
-
-Animated connecting lines with dashed patterns
-
-Realistic network topology visualization
-
-Workflow Timeline
-Visual representation of automation pipeline
-
-Status indicators (completed, active, pending)
-
-Responsive design adapts to mobile screens
-
-Active node pulse animation
+text
+Access Code: cyberpunk2024
+This is stored in localStorage after successful authentication.
 
 🎨 Customization
-Changing Colors
-Modify the gradient classes in each component to match your brand:
+Changing the Access Code
+Edit src/components/Terminal.jsx, line ~40:
 
 jsx
-// Example: Change dashboard gradient
-className="bg-gradient-to-br from-indigo-900 via-purple-800 to-gray-900"
-Adjusting Animation Speed
-Update the duration in tailwind.config.js:
-
-js
-animation: {
-  'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-  'float': 'float 8s ease-in-out infinite',
-}
-Modifying Live Stats Interval
-In LiveStats.jsx, change the interval duration:
+if (input.toLowerCase() === 'cyberpunk2024') {  // Change this value
+Adding New Projects
+Edit src/components/Projects.jsx, add to the projects array:
 
 jsx
-setInterval(() => {
-  // update logic
-}, 5000) // Change from 4000 to 5000ms
-📱 Responsive Breakpoints
-The UI is fully responsive with the following breakpoints:
-
-Mobile: < 640px (single column layout)
-
-Tablet: 640px - 1024px (2-3 columns)
-
-Desktop: > 1024px (full layout)
-
-🔧 Environment Variables
-Create a .env file in the root directory:
-
-env
-VITE_API_URL=https://your-api-endpoint.com
-VITE_APP_TITLE=NeuralFlow AI
-📦 Dependencies
-json
 {
-  "react": "^18.2.0",
-  "react-dom": "^18.2.0",
-  "@vitejs/plugin-react": "^4.2.1",
-  "tailwindcss": "^3.4.0",
-  "vite": "^5.0.8"
+  title: 'YOUR PROJECT',
+  description: 'Project description here',
+  tech: ['React', 'Tailwind', 'Three.js'],
+  icon: '🚀',
 }
+Modifying Skills
+Edit src/components/Skills.jsx, update the skills array:
+
+jsx
+{ name: 'NEW SKILL', level: 85, color: '#00ffff' }
+Changing Theme Colors
+Edit tailwind.config.js and the color classes in components, or modify the theme toggle logic in App.jsx.
+
+🌐 Browser Support
+Browser	Version
+Chrome	90+
+Firefox	88+
+Safari	14+
+Edge	90+
+Mobile Chrome	Latest
+Mobile Safari	Latest
+📱 Responsive Breakpoints
+Breakpoint	Width	Layout Changes
+Mobile	< 640px	Single column, reduced padding
+Tablet	640px - 1024px	Two columns, larger text
+Desktop	> 1024px	Four columns, full effects
+🔧 Configuration Options
+Tailwind Config (tailwind.config.js)
+Custom animations and gradients are already configured:
+
+animate-float - Floating hero element
+
+animate-glow - Pulsing neon text
+
+animate-pulse-slow - Slow pulsing effect
+
+Global Styles (src/index.css)
+Neon text effect via .neon-text
+
+Scanline animation via .scanline
+
+Custom scrollbar styling
+
+🎯 Future Enhancements
+Add Three.js 3D model in hero section
+
+Implement audio reactive elements
+
+Add more terminal commands (help, ls, cat)
+
+Create blog section with markdown support
+
+Add WebGL particle system
+
+Implement PWA capabilities
+
+Add dark/light mode toggle (beyond purple/blue)
+
 🤝 Contributing
+Contributions are welcome! Please follow these steps:
+
 Fork the repository
 
-Create your feature branch (git checkout -b feature/AmazingFeature)
+Create a feature branch (git checkout -b feature/AmazingFeature)
 
 Commit your changes (git commit -m 'Add some AmazingFeature')
 
@@ -194,59 +229,36 @@ Push to the branch (git push origin feature/AmazingFeature)
 Open a Pull Request
 
 📄 License
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-🙏 Acknowledgments
-Tailwind CSS - Utility-first CSS framework
-
-Font Awesome - Icon library
-
-Google Fonts - Inter font family
-
-Vite - Next generation frontend tooling
-
-📞 Support
-For support, email support@neuralflow.ai or open an issue in the GitHub repository.
-
-🎯 Roadmap
-Dark mode toggle
-
-More chart visualizations
-
-API integration for real data
-
-User authentication
-
-Multi-language support
-
-Export analytics reports
-
-📸 Screenshots
-Desktop View
-https://via.placeholder.com/800x400?text=Desktop+View
-
-Mobile View
-https://via.placeholder.com/400x600?text=Mobile+View
-
-Live Stats in Action
-https://via.placeholder.com/600x300?text=Live+Stats+Counter
-
-Built with ❤️ using React, Tailwind CSS, and Vite
-
-⭐ Star this repository if you find it useful!
+This project is licensed under the MIT License - see below:
 
 text
+MIT License
 
-This README provides:
-- **Project overview** and feature highlights
-- **Technical specifications** and tech stack details
-- **Clear installation instructions** for quick setup
-- **Detailed folder structure** for navigation
-- **Feature explanations** to understand functionality
-- **Customization guides** for branding and styling
-- **Responsive design notes** for mobile optimization
-- **Contributing guidelines** for collaboration
-- **Roadmap** for future improvements
-- **Support information** for users
+Copyright (c) 2024 Cyberpunk Developer
 
-You can customize the placeholder images, contact email, and add actual screenshots of your deployed application.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions...
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND...
+🙏 Acknowledgments
+Inspired by cyberpunk aesthetics from Blade Runner, Cyberpunk 2077, and Akira
+
+Neon color palette inspired by synthwave and outrun art
+
+Terminal UI concept from classic hacker movies
+
+Particle animation system inspired by modern Three.js portfolios
+
+📧 Contact
+For any inquiries, please reach out through the contact form in the portfolio or open an issue on GitHub.
+
+<div align="center">
+Made with ⚡ and 🟣 by a cyberpunk enthusiast
+
+Report Bug • Request Feature
+
+</div> ```
