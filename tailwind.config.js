@@ -1,26 +1,25 @@
 // tailwind.config.js
 /** @type {import('tailwindcss').Config} */
 export default {
-  content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
   theme: {
     extend: {
-      animation: {
-        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-        'float': 'float 6s ease-in-out infinite',
-        'glow': 'glow 2s ease-in-out infinite alternate',
+      fontFamily: {
+        'inter': ['Inter', 'sans-serif'],
+        'alegreya': ['Alegreya', 'serif'],
       },
-      keyframes: {
-        float: {
-          '0%, 100%': { transform: 'translateY(0px)' },
-          '50%': { transform: 'translateY(-20px)' },
-        },
-        glow: {
-          '0%': { textShadow: '0 0 5px #00ffff, 0 0 10px #00ffff' },
-          '100%': { textShadow: '0 0 20px #00ffff, 0 0 30px #ff00ff' },
-        }
+      colors: {
+        'primary-red': '#FF2625',
+        'dark-charcoal': '#3A1212',
+        'soft-pink': '#FFF3F4',
+        'light-orange': '#FFA9A9',
+        'warm-yellow': '#FCC757',
       },
-      backgroundImage: {
-        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+      screens: {
+        'xs': '475px',
       }
     },
   },
