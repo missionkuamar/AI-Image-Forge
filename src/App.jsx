@@ -1,49 +1,19 @@
-import React, { useState, useEffect } from 'react';
-import Navigation from './components/Navigation';
-import Hero from './components/Hero';
-import FeatureSection from './components/FeatureSection';
-import VehicleShowcase from './components/VehicleShowcase';
-import Footer from './components/Footer';
-import { loadPreference, savePreference } from './utils/localStorage';
+// src/App.jsx
+import React from 'react';
+import BentoGrid from './components/BentoGrid';
+import ThemeToggle from './components/ThemeToggle';
 
 function App() {
-  const [isLoaded, setIsLoaded] = useState(false);
-  const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
-  
-  useEffect(() => {
-    // Load user preference from localStorage
-    const savedMotionPref = loadPreference('reducedMotion');
-    if (savedMotionPref !== null) {
-      setPrefersReducedMotion(savedMotionPref);
-    } else {
-      // Check system preference
-      const mediaQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
-      setPrefersReducedMotion(mediaQuery.matches);
-    }
-    
-    // Trigger entrance animation after a tiny delay
-    const timer = setTimeout(() => setIsLoaded(true), 100);
-    return () => clearTimeout(timer);
-  }, []);
-  
-  const toggleReducedMotion = () => {
-    const newValue = !prefersReducedMotion;
-    setPrefersReducedMotion(newValue);
-    savePreference('reducedMotion', newValue);
-  };
-  
   return (
-    <div className={`min-h-screen bg-white ${isLoaded ? 'opacity-100' : 'opacity-0'} transition-opacity duration-700`}>
-      <Navigation 
-        prefersReducedMotion={prefersReducedMotion} 
-        onToggleMotion={toggleReducedMotion} 
-      />
-      <main>
-        <Hero prefersReducedMotion={prefersReducedMotion} />
-        <FeatureSection prefersReducedMotion={prefersReducedMotion} />
-        <VehicleShowcase prefersReducedMotion={prefersReducedMotion} />
-      </main>
-      <Footer />
+    <div className="min-h-screen bg-gray-50 dark:bg-gray-900 transition-colors duration-300">
+      <ThemeToggle />
+      <BentoGrid />
+      
+      {/* Footer */}
+      <footer className="text-center py-8 text-gray-500 dark:text-gray-400 text-sm border-t border-gray-200 dark:border-gray-800 mt-12">
+        <p>Bento Grid Portfolio • Inspired by Apple & Notion • Modern SaaS Design</p>
+        <p className="mt-1">✨ Interactive widgets • Local storage theme • Fully responsive ✨</p>
+      </footer>
     </div>
   );
 }

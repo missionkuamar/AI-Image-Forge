@@ -9,13 +9,15 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@react-three/drei": "^9.92.7",
+    "@react-three/fiber": "^8.15.12",
     "@reduxjs/toolkit": "^1.9.7",
     "@studio-freight/lenis": "^1.0.42",
     "axios": "^1.16.1",
     "clsx": "^2.1.1",
     "date-fns": "^2.30.0",
     "express-session": "^1.19.0",
-    "framer-motion": "^12.40.0",
+    "framer-motion": "^10.16.4",
     "howler": "^2.2.4",
     "html2canvas": "^1.4.1",
     "jspdf": "^2.5.2",
@@ -34,7 +36,8 @@
     "react-router-dom": "^6.30.4",
     "react-select": "^5.10.2",
     "speakeasy": "^2.0.0",
-    "tailwind-merge": "^2.5.5"
+    "tailwind-merge": "^2.5.5",
+    "three": "^0.158.0"
   },
   "devDependencies": {
     "@types/react": "^18.3.12",
