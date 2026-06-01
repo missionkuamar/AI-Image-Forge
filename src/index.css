@@ -3,39 +3,67 @@
 @tailwind utilities;
 
 @layer base {
-  * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  html {
+    @apply scroll-smooth;
   }
   
   body {
-    background-color: #0a0a0a;
-    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-    overflow-x: hidden;
+    @apply bg-white text-black antialiased;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
   }
+  
+  /* Luxury selection color */
+  ::selection {
+    @apply bg-black text-white;
+  }
+  
+  /* Smooth scroll behavior */
+  .smooth-scroll {
+    scroll-behavior: smooth;
+  }
+  
+  /* Hide scrollbar while keeping functionality */
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
 
-  /* Custom scrollbar for horizontal scroll rows */
-  .horizontal-scroll::-webkit-scrollbar {
-    height: 6px;
+@layer components {
+  .container-luxury {
+    @apply max-w-7xl mx-auto px-6 md:px-12 lg:px-20;
   }
   
-  .horizontal-scroll::-webkit-scrollbar-track {
-    background: #1a1a1a;
-    border-radius: 10px;
+  .heading-1 {
+    @apply text-6xl sm:text-7xl md:text-8xl lg:text-9xl font-light tracking-tight leading-[1.1];
   }
   
-  .horizontal-scroll::-webkit-scrollbar-thumb {
-    background: #e50914;
-    border-radius: 10px;
+  .heading-2 {
+    @apply text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-light tracking-tight leading-[1.15];
   }
   
-  .horizontal-scroll::-webkit-scrollbar-thumb:hover {
-    background: #f6121d;
+  .heading-3 {
+    @apply text-2xl sm:text-3xl md:text-4xl font-light tracking-wide;
   }
+  
+  .body-text {
+    @apply text-base sm:text-lg font-light leading-relaxed tracking-wide text-gray-700;
+  }
+  
+  .nav-link {
+    @apply text-sm uppercase tracking-wider font-medium transition-all duration-300 hover:tracking-super-wide;
+  }
+  
+  .btn-luxury {
+    @apply inline-block px-8 py-3 border border-black bg-transparent text-black text-sm uppercase tracking-wider font-medium transition-all duration-300 hover:bg-black hover:text-white;
+  }
+}
 
-  /* Smooth hover transitions */
-  .card-hover {
-    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-  }
+/* Custom utility for super-wide tracking on hover */
+.hover\:tracking-super-wide:hover {
+  letter-spacing: 0.3em;
 }

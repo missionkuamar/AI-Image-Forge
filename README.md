@@ -1,266 +1,249 @@
-# 🎬 Netflix Style Portfolio - Cinematic Showcase
+# Minimal Black & White UI ⚫⚪
 
-A stunning, production-ready portfolio website inspired by Netflix's UI design. Built with React, Vite, TailwindCSS, and featuring horizontal scrolling project cards, hover expand effects, video previews, and localStorage persistence.
+A Tesla-inspired luxury monochrome landing page built with React, Vite, and Tailwind CSS. Features elegant typography, smooth transitions, and a responsive design focused on spacing and minimalism.
 
-![Netflix Style Portfolio Demo](https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80)
+![Preview](https://via.placeholder.com/1200x600/000000/FFFFFF?text=LUXE+Monochrome+Design)
 
 ## ✨ Features
 
-- **🎥 Cinematic Hero Banner** - Full-width video background with animated content overlay
-- **📱 Horizontal Scrolling Cards** - Smooth horizontal scroll rows with custom navigation buttons
-- **🪄 Hover Expand Effect** - Cards scale up and reveal additional project details on hover
-- **🎬 Video Previews** - Auto-playing video previews when hovering over project cards
-- **🌙 Dark Cinematic Theme** - Netflix-inspired red/black color scheme with gradient overlays
-- **💾 LocalStorage Persistence** - Project data automatically saved to browser localStorage
-- **📱 Fully Responsive** - Optimized for mobile, tablet, and desktop devices
-- **🎯 Smooth Animations** - CSS transitions and keyframe animations for polished UX
-- **🔍 Multi-row Layout** - Multiple project rows (Featured, Award Winners, Latest Releases)
+- **Monochrome Design** - Pure black and white palette with subtle opacity variations
+- **Luxury Typography** - Inter font family with wide tracking and responsive headings
+- **Smooth Transitions** - Custom cubic-bezier easing and fluid animations
+- **Responsive Layout** - Mobile-first design that works on all devices
+- **localStorage Support** - Saves user preferences (motion reduction, scroll positions)
+- **Accessibility** - Respects reduced motion preferences with toggle option
+- **Tesla-inspired Aesthetics** - Clean navigation, full-bleed hero sections, vehicle showcase
 
-## 🛠️ Tech Stack
+## 🚀 Tech Stack
 
-| Technology | Purpose |
-|------------|---------|
-| **React 18** | UI framework with hooks |
-| **Vite** | Build tool and dev server |
-| **TailwindCSS** | Utility-first styling |
-| **Lucide React** | Icon library |
-| **LocalStorage API** | Data persistence |
+- **React 18** - UI library
+- **Vite** - Build tool and development server
+- **Tailwind CSS** - Utility-first CSS framework
+- **PostCSS** - CSS processing
+- **localStorage API** - Client-side persistence
 
-## 📁 Folder Structure
-netflix-portfolio/
-├── index.html # Entry HTML file
-├── package.json # Dependencies and scripts
-├── vite.config.js # Vite configuration
-├── tailwind.config.js # TailwindCSS config
-├── postcss.config.js # PostCSS config
+## 📁 Project Structure
+minimal-black-white-ui/
+├── index.html
+├── package.json
+├── vite.config.js
+├── tailwind.config.js
+├── postcss.config.js
 ├── public/
-│ └── vite.svg # Public assets
+│ └── hero-bg.jpg # Placeholder image
 └── src/
-├── main.jsx # React entry point
-├── App.jsx # Main app component
-├── index.css # Global styles + Tailwind
+├── main.jsx # Entry point
+├── App.jsx # Root component
+├── index.css # Global styles & Tailwind
 ├── components/
-│ ├── HeroBanner.jsx # Hero section with video
-│ ├── ProjectRow.jsx # Horizontal scroll container
-│ ├── ProjectCard.jsx # Individual project card
-│ └── VideoPreview.jsx # Video hover component
-├── hooks/
-│ └── useLocalStorage.js # Custom localStorage hook
-├── data/
-│ └── defaultProjects.js # Default project data
+│ ├── Navigation.jsx # Responsive navbar
+│ ├── Hero.jsx # Hero section with parallax
+│ ├── FeatureSection.jsx # Design philosophy
+│ ├── VehicleShowcase.jsx # Product showcase
+│ └── Footer.jsx # Footer with links
 └── utils/
-└── constants.js # App constants and config
+└── localStorage.js # Storage utilities
 
 text
 
-## 🚀 Installation & Setup
+## 🛠️ Installation
 
 ### Prerequisites
-- Node.js (v16 or higher)
-- npm or yarn package manager
 
-### Step 1: Create and navigate to project
+- Node.js (v16 or higher)
+- npm or yarn
+
+### Setup Instructions
+
+1. **Clone or create the project directory**
 
 ```bash
-# Create new Vite project with React template
-npm create vite@latest netflix-portfolio -- --template react
+mkdir minimal-black-white-ui
+cd minimal-black-white-ui
+Create all the files as shown in the project structure above
 
-# Enter project directory
-cd netflix-portfolio
-Step 2: Install dependencies
+Install dependencies
+
 bash
-# Install TailwindCSS and its dependencies
-npm install -D tailwindcss postcss autoprefixer
+npm install
+Start the development server
 
-# Initialize TailwindCSS configuration
-npx tailwindcss init -p
-
-# Install additional required packages
-npm install lucide-react
-Step 3: Configure TailwindCSS
-Replace the contents of tailwind.config.js with:
-
-javascript
-/** @type {import('tailwindcss').Config} */
-export default {
-  content: [
-    "./index.html",
-    "./src/**/*.{js,ts,jsx,tsx}",
-  ],
-  theme: {
-    extend: {
-      animation: {
-        'fade-in': 'fadeIn 0.5s ease-in-out',
-        'scale-up': 'scaleUp 0.3s ease-out',
-      },
-      keyframes: {
-        fadeIn: {
-          '0%': { opacity: '0' },
-          '100%': { opacity: '1' },
-        },
-        scaleUp: {
-          '0%': { transform: 'scale(0.95)' },
-          '100%': { transform: 'scale(1)' },
-        },
-      },
-    },
-  },
-  plugins: [],
-}
-Step 4: Create all project files
-Copy the following files into their respective locations (see folder structure above):
-
-src/main.jsx
-
-src/App.jsx
-
-src/index.css
-
-src/components/HeroBanner.jsx
-
-src/components/ProjectRow.jsx
-
-src/components/ProjectCard.jsx
-
-src/components/VideoPreview.jsx
-
-src/hooks/useLocalStorage.js
-
-src/data/defaultProjects.js
-
-src/utils/constants.js
-
-Step 5: Start development server
 bash
 npm run dev
-Open http://localhost:5173 to view your portfolio.
+Open your browser and navigate to http://localhost:3000
 
-📦 Building for Production
-bash
-# Create production build
-npm run build
+📦 Available Scripts
+Command	Description
+npm run dev	Starts development server at localhost:3000
+npm run build	Builds the app for production to dist/ folder
+npm run preview	Previews the production build locally
+🎨 Design System
+Typography
+Element	Size	Weight	Tracking
+H1	6xl - 9xl	Light (300)	Tight
+H2	4xl - 7xl	Light (300)	Tight
+Body	Base - lg	Light (300)	Wide
+Navigation	XS	Medium (500)	Wider
+Color Palette
+Primary: #000000 (Black)
 
-# Preview production build locally
-npm run preview
-The build output will be in the dist/ folder, ready for deployment.
+Secondary: #FFFFFF (White)
 
-🎨 Customization Guide
-Adding Your Own Projects
-Edit src/data/defaultProjects.js to add or modify projects:
+Accents: Opacity variations (5%, 10%, 20%, 40%, 60%, 80%)
 
+Spacing System
+Container max-width: 1280px (7xl)
+
+Horizontal padding: 1.5rem (mobile) → 3rem (md) → 5rem (lg)
+
+Section padding: 6rem (mobile) → 8rem (desktop)
+
+Component gaps: 1rem - 4rem based on context
+
+Animations
+Animation	Duration	Easing
+Fade Up	0.8s	cubic-bezier(0.2, 0.9, 0.4, 1.1)
+Fade In	0.6s	ease-out
+Scale In	0.5s	cubic-bezier(0.2, 0.9, 0.4, 1.1)
+Hover transitions	0.3s	ease
+💾 localStorage Features
+The app stores the following user preferences:
+
+Key	Description	Values
+luxe_reducedMotion	User's motion preference	true / false
+luxe_viewMode	Grid or list view mode	'grid' / 'list'
+luxe_scroll_{path}	Saved scroll positions	Number (pixels)
+localStorage Utilities
 javascript
-{
-  id: 7,                                    // Unique identifier
-  title: "YOUR PROJECT TITLE",              // Display title
-  category: "Film / Series / Short",        // Category label
-  description: "Your project description",  // Shown on hover
-  thumbnail: "https://your-image-url.jpg",  // Card thumbnail
-  videoPreview: "https://video-url.mp4",    // Auto-play preview
-  year: "2024",                             // Release year
-  rating: "9.5"                             // Rating (0-10)
-}
-Changing Hero Banner
-Update src/utils/constants.js:
+import { savePreference, loadPreference } from './utils/localStorage';
 
-javascript
-export const HERO_CONTENT = {
-  title: "YOUR TITLE",
-  subtitle: "YOUR SUBTITLE",
-  description: "Your hero description text",
-  ctaText: "EXPLORE WORK",
-  backgroundVideo: "https://your-video-url.mp4"
-};
-Styling Modifications
-Primary Color: Change red-600/red-500 classes to any TailCSS color
+// Save a preference
+savePreference('reducedMotion', true);
 
-Card Width: Adjust w-[280px] in ProjectCard.jsx
+// Load a preference
+const motionPref = loadPreference('reducedMotion');
 
-Animation Timing: Modify duration-300 classes
-
-Adding More Rows
-In src/App.jsx, duplicate the ProjectRow component:
-
-jsx
-<ProjectRow 
-  title="YOUR ROW TITLE" 
-  projects={projects.filter(p => p.category === "Your Category")} 
-/>
-🌐 Deployment Options
-Deploy to Netlify
-bash
-# Build the project
-npm run build
-
-# Drag and drop the 'dist' folder to Netlify
-# Or use Netlify CLI
-npx netlify deploy --prod --dir=dist
-Deploy to Vercel
-bash
-# Install Vercel CLI
-npm i -g vercel
-
-# Deploy
-vercel --prod
-Deploy to GitHub Pages
-bash
-# Install gh-pages
-npm install --save-dev gh-pages
-
-# Add to package.json scripts
-"deploy": "gh-pages -d dist"
-
-# Build and deploy
-npm run build && npm run deploy
+// Remove a preference
+removePreference('reducedMotion');
 📱 Responsive Breakpoints
-Breakpoint	Width	Behavior
-Mobile	< 768px	Card width: 280px, reduced padding
-Tablet	768px - 1024px	Card width: 320px
-Desktop	> 1024px	Card width: 360px, enhanced animations
-🔧 Troubleshooting
-Videos not auto-playing
-Browsers may block autoplay with sound. Videos are set to muted by default
+Breakpoint	Prefix	Width
+Mobile	(default)	< 640px
+Tablet	sm:	≥ 640px
+Desktop	md:	≥ 768px
+Large Desktop	lg:	≥ 1024px
+XL Desktop	xl:	≥ 1280px
+2XL Desktop	2xl:	≥ 1536px
+🎯 Component Documentation
+Navigation
+Fixed navbar that becomes translucent on scroll. Includes mobile hamburger menu and motion preference toggle.
 
-Check that video URLs support CORS and are accessible via HTTPS
+Props:
 
-Horizontal scroll not smooth
-Ensure scroll-behavior: smooth is in CSS
+prefersReducedMotion (boolean) - Current motion preference state
 
-Check that browser supports CSS scroll-behavior
+onToggleMotion (function) - Callback to toggle motion preference
 
-LocalStorage not persisting
-Verify browser localStorage is enabled
+Hero
+Full-screen hero section with subtle mouse-follow parallax effect. Includes geometric background elements.
 
-Check for console errors regarding storage quota
+Props:
 
-📄 License
-MIT License - feel free to use this for personal or commercial projects.
+prefersReducedMotion (boolean) - Disables parallax when true
+
+FeatureSection
+Displays design philosophy features in a 2-column grid. Includes a quote section.
+
+Props:
+
+prefersReducedMotion (boolean) - Controls animation behavior
+
+VehicleShowcase
+Tab-based product showcase with vehicle specifications. Features hover transitions and spec bars.
+
+Props:
+
+prefersReducedMotion (boolean) - Controls animation behavior
+
+Footer
+Multi-column footer with links, copyright, and legal information.
+
+🔧 Customization
+Changing Colors
+Modify the color classes in Tailwind configuration or component files. The design uses:
+
+text-black / text-white
+
+Opacity modifiers: text-black/40, bg-white/10
+
+Modifying Typography
+Update the heading-1, heading-2, etc., classes in index.css:
+
+css
+.heading-1 {
+  @apply text-7xl md:text-8xl lg:text-9xl font-light tracking-tight;
+}
+Adding New Sections
+Create a new component in src/components/
+
+Import and add it to App.jsx
+
+Follow the existing spacing and animation patterns
+
+Changing Animation Timing
+Modify the transitionTimingFunction in tailwind.config.js:
+
+javascript
+transitionTimingFunction: {
+  'luxury': 'cubic-bezier(0.2, 0.9, 0.4, 1.1)',
+}
+🌐 Browser Support
+Browser	Version
+Chrome	Latest
+Firefox	Latest
+Safari	Latest
+Edge	Latest
+📝 License
+MIT © [Your Name]
+
+🙏 Inspiration
+Tesla Motors Website - For minimal navigation and full-bleed imagery
+
+Apple Design Language - For typography and spacing philosophy
+
+Bauhaus Movement - For the "form follows function" approach
 
 🤝 Contributing
-Contributions are welcome! Please feel free to submit a Pull Request.
-
 Fork the repository
 
-Create your feature branch (git checkout -b feature/AmazingFeature)
+Create your feature branch (git checkout -b feature/amazing-feature)
 
-Commit your changes (git commit -m 'Add some AmazingFeature')
+Commit your changes (git commit -m 'Add some amazing feature')
 
-Push to the branch (git push origin feature/AmazingFeature)
+Push to the branch (git push origin feature/amazing-feature)
 
 Open a Pull Request
 
-📧 Contact
-Project Link: https://github.com/yourusername/netflix-portfolio
+🐛 Known Issues
+Image placeholders should be replaced with actual assets before production
 
-🎯 Quick Commands Reference
-bash
-npm run dev        # Start development server
-npm run build      # Create production build
-npm run preview    # Preview production build
-npm run deploy     # Deploy to GitHub Pages (if configured)
-🌟 Credits
-Video previews from Mixkit
+Mouse parallax effect on hero section may be jittery on some touch devices
 
-Thumbnail images from Unsplash
+Vehicle showcase images are using placeholder divs - add actual images in production
 
-Icons from Lucide and FontAwesome
+🗺️ Roadmap
+Add dark/light mode toggle
 
+Implement full vehicle gallery
+
+Add smooth scroll to sections
+
+Integrate with headless CMS
+
+Add form validation for contact section
+
+Implement PWA support
+
+📞 Contact
+Project Link: https://github.com/yourusername/minimal-black-white-ui
+
+Built with ⚫⚪ and attention to every pixel
