@@ -1,4 +1,4 @@
-// tailwind.config.js
+// tailwind.config.js - create this file
 /** @type {import('tailwindcss').Config} */
 export default {
   content: [
@@ -7,20 +7,12 @@ export default {
   ],
   theme: {
     extend: {
+      animation: {
+        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+      },
       fontFamily: {
-        'inter': ['Inter', 'sans-serif'],
-        'alegreya': ['Alegreya', 'serif'],
+        sans: ['Inter', 'system-ui', 'sans-serif'],
       },
-      colors: {
-        'primary-red': '#FF2625',
-        'dark-charcoal': '#3A1212',
-        'soft-pink': '#FFF3F4',
-        'light-orange': '#FFA9A9',
-        'warm-yellow': '#FCC757',
-      },
-      screens: {
-        'xs': '475px',
-      }
     },
   },
   plugins: [],
